@@ -13,4 +13,5 @@ La actividad ha sido realizada de manera individual por **Teguayco Gutiérrez Go
 
 **Recursos**
 
-1. 
+1. Lawson, R. (2015). _Web Scraping with Python_. Packt Publishing Ltd. Chapter 2. Scraping the Data.
+2. Mitchel, R. (2015). _Web Scraping with Python: Collecting Data from the Modern Web_. O'Reilly Media, Inc. Chapter 1. Your First Web Scraper.
