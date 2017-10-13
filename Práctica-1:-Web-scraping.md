@@ -9,7 +9,7 @@ La actividad ha sido realizada de manera individual por **Teguayco Gutiérrez Go
 **Ficheros del código fuente**
 
 * **src/main.py**: punto de entrada al programa. Inicia el proceso de scraping.
-* **src/scraper.py**: contiene la implementación de la clase _AccidentsScraper_ cuyos métodos generan el conjunto de datos a partir de la base de datos online [PlaneCrashInfo](http://www.planecrashinfo.com//database.htm).
+* **src/scraper.py**: contiene la implementación de la clase _AccidentsScraper_ cuyos métodos generan el conjunto de datos a partir de la base de datos online [PlaneCrashInfo](http://www.planecrashinfo.com/database.htm).
 
 **Recursos**
 
